@@ -1,4 +1,4 @@
-# 🧪 TrustTest — Rigorous Experimentation & Decision Intelligence Platform
+#  TrustTest — Rigorous Experimentation & Decision Intelligence Platform
 
 > Behavioral rigor for A/B testing: catches the mistakes that make "winning" experiments fail to replicate.
 
@@ -184,10 +184,4 @@ Being upfront about scope rather than overstating it:
 - [ ] Cluster-randomization support for marketplace/network-effect experiments
 - [ ] Automated Slack/email digest of experiment health checks
 
----
 
-## License
-MIT
-
-## Author
-[Your Name] — [LinkedIn](#) · [Portfolio](#)
