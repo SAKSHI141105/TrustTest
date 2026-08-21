@@ -1,27 +1,79 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: #FAFAF8;
+    --ink: #1C2541;
+    --trust-teal: #2E6F6E;
+    --alert-amber: #C98A2C;
+    --risk-red: #B3441E;
+    --muted: #6B7280;
+
+    --foreground: var(--ink);
+    --card: #FAFAF8;
+    --card-foreground: var(--ink);
+    --popover: #FAFAF8;
+    --popover-foreground: var(--ink);
+    --primary: var(--trust-teal);
+    --primary-foreground: #FAFAF8;
+    --secondary: #F1F1EC;
+    --secondary-foreground: var(--ink);
+    --muted-foreground: var(--muted);
+    --accent: #F1F1EC;
+    --accent-foreground: var(--ink);
+    --destructive: var(--risk-red);
+    --destructive-foreground: #FAFAF8;
+    --border: #E5E5DF;
+    --input: #E5E5DF;
+    --ring: var(--trust-teal);
+    --radius: 6px;
+  }
+
+  .dark {
+    --background: #0E131F;
+    --ink: #F4F4F6;
+    --trust-teal: #3C8F8E;
+    --alert-amber: #E29F3E;
+    --risk-red: #D15B32;
+    --muted: #9CA3AF;
+
+    --foreground: var(--ink);
+    --card: #0E131F;
+    --card-foreground: var(--ink);
+    --popover: #0E131F;
+    --popover-foreground: var(--ink);
+    --primary: var(--trust-teal);
+    --primary-foreground: #0E131F;
+    --secondary: #1C2541;
+    --secondary-foreground: var(--ink);
+    --muted-foreground: var(--muted);
+    --accent: #1C2541;
+    --accent-foreground: var(--ink);
+    --destructive: var(--risk-red);
+    --destructive-foreground: #F4F4F6;
+    --border: #1E294B;
+    --input: #1E294B;
+    --ring: var(--trust-teal);
+    --radius: 6px;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  html {
+    @apply font-sans;
   }
 }
